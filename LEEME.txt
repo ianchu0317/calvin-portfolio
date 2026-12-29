@@ -1,8 +1,4 @@
-Portfolio estático (no necesita build ni base de datos).
-1. Copiá los 3 PDFs en documents/ (ver documents/LEEME.txt).
-2. Probalo abriendo index.html.
-3. Publicar:
- - Netlify: arrastrá la carpeta a app.netlify.com/drop
- - Cloudflare Pages: subida directa de la carpeta
- - GitHub Pages: subí el contenido a un repo y activá Pages
- - Servidor propio: copiá el contenido a la raíz web (Nginx/Apache)
+Copiá acá los PDFs con estos nombres exactos:
+Calvin-Chen-Healthy-Block-2026.pdf
+Calvin-Chen-Zhongping-Urban-Study-2026.pdf
+Calvin-Chen-Urban-Forest-Hostel-2025.pdf
