@@ -1,0 +1,1 @@
+document.querySelectorAll('img.portfolio-image').forEach(img => { img.addEventListener('contextmenu', event => event.preventDefault()); img.addEventListener('dragstart', event => event.preventDefault()); });
